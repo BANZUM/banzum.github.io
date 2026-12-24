@@ -3,95 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title>Banzum: para pais e responsáveis</title>
-<style>
-  :root {
-    --fundo: #f4f1e8;
-    --papel: #fffdf7;
-    --tinta: #1d2a28;
-    --tinta2: #4a5d59;
-    --casco: #0f5566;
-    --faixa: #f2c14e;
-    --borda: #d9d2c0;
-    --aviso: #fff1c7;
-    --aviso-borda: #d9a400;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --fundo: #0b2a31;
-      --papel: #0f3640;
-      --tinta: #f7f0e1;
-      --tinta2: #c6dbd6;
-      --casco: #8fd3e0;
-      --faixa: #f2c14e;
-      --borda: #24525c;
-      --aviso: #3a3214;
-      --aviso-borda: #d9a400;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--fundo);
-    color: var(--tinta);
-    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
-  header {
-    background: #0f5566;
-    color: #f7f0e1;
-    border-bottom: 6px solid #f2c14e;
-    padding: 28px 16px 22px;
-  }
-  header .miolo, main { max-width: 720px; margin: 0 auto; }
-  .nome {
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    font-size: 15px;
-    color: #f2c14e;
-    margin: 0 0 4px;
-  }
-  h1 { font-size: 28px; line-height: 1.2; margin: 0; }
-  main { padding: 8px 16px 40px; }
-  .resumo {
-    background: var(--papel);
-    border: 1px solid var(--borda);
-    border-left: 6px solid var(--faixa);
-    border-radius: 12px;
-    padding: 14px 18px;
-    margin: 22px 0 8px;
-  }
-  .resumo p { margin: 0; }
-  h2 {
-    font-size: 20px;
-    color: var(--casco);
-    margin: 30px 0 6px;
-  }
-  p, li { color: var(--tinta); }
-  ul { padding-left: 22px; margin: 6px 0; }
-  li { margin: 4px 0; }
-  .nota { color: var(--tinta2); font-size: 15px; }
-  .contato { font-weight: 700; }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borda); }
-  th { color: var(--casco); }
-  footer {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 0 16px 36px;
-    color: var(--tinta2);
-    font-size: 15px;
-  }
-  footer a, main a { color: var(--casco); }
-</style>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f5566">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header>
-  <div class="miolo">
-    <p class="nome">BANZUM</p>
-    <h1>Para pais e responsáveis</h1>
-  </div>
-</header>
+<header class="topo"><div><a href="../" aria-label="Página inicial do Banzum"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Banzum" viewBox="-154 -154 11493 1895"><defs><g id="l" transform="translate(0 1473) scale(1 -1)"><path transform="translate(0 0)" d="M1640 1106Q1640 786 1307 756V745Q1481 741 1581 650Q1681 559 1681 387Q1681 315 1664 246Q1647 176 1590 122Q1534 68 1428 34Q1321 0 1141 0H41V371Q129 371 167 394Q205 418 205 483V989Q205 1055 167 1078Q129 1102 41 1102V1473H1210Q1348 1473 1433 1442Q1518 1411 1564 1360Q1610 1309 1625 1242Q1640 1176 1640 1106ZM944 371Q1028 371 1060 404Q1092 436 1092 512Q1092 588 1060 622Q1028 657 944 657H795V371ZM795 834H946Q1008 834 1036 874Q1063 913 1063 969Q1063 1022 1036 1062Q1008 1102 946 1102H795Z"/><path transform="translate(1763 0)" d="M838 514H522L508 471Q492 428 510 400Q528 371 586 371H643V0H20V371H61Q133 371 158 400Q182 428 205 483L410 989Q432 1047 418 1074Q403 1102 330 1102H309V1473H1337V1102H1317Q1243 1102 1228 1073Q1214 1044 1237 989L1442 483Q1454 455 1464 434Q1473 414 1487 400Q1501 385 1524 378Q1548 371 1585 371H1626V0H717V371H772Q829 371 848 400Q868 428 852 471ZM573 670H786L686 977H678Z"/><path transform="translate(3451 0)" d="M1831 1473V1102Q1743 1102 1716 1073Q1688 1044 1688 989V0H1087L565 817V471Q565 406 603 388Q641 371 729 371V0H41V371Q129 371 167 394Q205 418 205 483V989Q205 1055 167 1078Q129 1102 41 1102V1473H827L1327 690V989Q1327 1055 1300 1078Q1272 1102 1184 1102V1473Z"/><path transform="translate(5343 0)" d="M979 330Q1020 330 1044 344Q1069 358 1082 389Q1094 420 1097 469Q1100 518 1100 586H1450V0H41V330L737 1143H537Q496 1143 471 1128Q446 1114 434 1084Q422 1053 419 1004Q416 954 416 887H66V1473H1450V1143L754 330Z"/><path transform="translate(6875 0)" d="M930 1473V1102Q854 1102 824 1078Q795 1055 795 1001V539Q795 502 803 468Q811 434 830 408Q850 381 882 366Q915 350 965 350Q1061 350 1105 400Q1149 451 1149 537V997Q1149 1059 1112 1080Q1075 1102 1010 1102V1473H1669V1102Q1602 1102 1566 1082Q1530 1063 1530 1001V524Q1530 432 1506 332Q1483 233 1414 150Q1346 68 1219 14Q1092 -41 883 -41Q731 -41 622 -14Q512 14 436 59Q360 104 315 162Q270 219 246 280Q221 342 213 400Q205 459 205 508V989Q205 1055 167 1078Q129 1102 41 1102V1473Z"/><path transform="translate(8626 0)" d="M1477 0V371Q1565 371 1592 394Q1620 418 1620 483V1057L1278 0H893L545 1001V471Q545 438 551 418Q557 399 572 388Q588 377 616 374Q645 371 688 371V0H41V371Q129 371 167 394Q205 418 205 483V989Q205 1055 167 1078Q129 1102 41 1102V1473H993L1223 782L1423 1473H2363V1102Q2275 1102 2238 1078Q2200 1055 2200 989V483Q2200 418 2238 394Q2275 371 2363 371V0Z"/></g></defs><g stroke-linejoin="round" stroke-width="154"><use xlink:href="#l" x="0" y="0" transform="translate(115 115)" fill="#c8372a" stroke="#c8372a"/><use xlink:href="#l" fill="#3a1d0f" stroke="#3a1d0f"/></g><use xlink:href="#l" fill="#f2c14e"/></svg></a>
+<h1>Para pais e responsáveis</h1>
+<p>Última atualização: 23 de dezembro de 2026.</p></div></header>
+<div class="corpo">
+<nav class="indice" aria-label="Nesta página"><ul><li><a href="#pais-1">O que é o jogo</a></li><li><a href="#pais-2">Classificação indicativa</a></li><li><a href="#pais-3">O que se ganha, e como</a></li><li><a href="#pais-4">Tempo de jogo</a></li><li><a href="#pais-5">Privacidade</a></li><li><a href="#pais-6">O que dá para ajustar nas Opções</a></li><li><a href="#pais-7">Os riscos que avaliamos</a></li><li><a href="#pais-8">Fale com a gente</a></li></ul></nav>
 <main>
   <div class="resumo">
     <p><strong>Em resumo:</strong> o Banzum é uma corrida de barco pelos rios da Amazônia, com as lendas do Norte. É grátis,
@@ -99,7 +22,7 @@
     pessoal. Tudo o que se ganha no jogo se ganha correndo.</p>
   </div>
 
-  <h2>O que é o jogo</h2>
+  <h2 id="pais-1">O que é o jogo</h2>
   <p>Cada jogador escolhe uma lenda do Norte (Curupira, Iara, Boto, Matinta Perera, Mapinguari, Mulher-Cobra, Caipora ou
   Boi-bumbá), um motor e um rio, e corre contra as outras lendas em sete lugares: Porto Velho, no Madeira; Rio Branco, no
   Acre; Manaus, no Negro; Alter do Chão, no Tapajós; Ilha do Marajó, na foz do Amazonas; Boa Vista, no Rio Branco; e Macapá,
@@ -108,7 +31,7 @@
   <p>O jogo está em português, inglês e espanhol. Segue o idioma do aparelho, e dá para trocar nas Opções. As falas das
   lendas são em português, e há legendas.</p>
 
-  <h2>Classificação indicativa</h2>
+  <h2 id="pais-2">Classificação indicativa</h2>
   <p>O Banzum é feito para todas as idades. A classificação indicativa sai com a chegada do jogo à
   loja e vai aparecer na página da loja, na abertura do jogo e nas Opções, em Pausa e pais. Em outros países, a loja
   mostra a classificação de lá.</p>
@@ -125,7 +48,7 @@
     bate. Não há álcool nem droga.</li>
   </ul>
 
-  <h2>O que se ganha, e como</h2>
+  <h2 id="pais-3">O que se ganha, e como</h2>
   <p>Tudo se ganha correndo. Nada se compra, e o que foi ganho não some. Quando falta algo
   para ganhar um prêmio, o jogo diz o que falta, em uma frase.</p>
   <ul>
@@ -153,7 +76,7 @@
     copa não apaga troféu nem título.</li>
   </ul>
 
-  <h2>Tempo de jogo</h2>
+  <h2 id="pais-4">Tempo de jogo</h2>
   <ul>
     <li>O lembrete de pausa vem ligado, em 60 minutos de corrida e de passeio. Ele aparece nas paradas: na volta ao menu,
     entre as etapas da copa, no Correr de novo e, no passeio, ao cruzar a linha de uma volta; a corrida nunca é
@@ -166,7 +89,7 @@
     <li>Vale combinar com a criança um tempo para parar e, de vez em quando, jogar junto.</li>
   </ul>
 
-  <h2>Privacidade</h2>
+  <h2 id="pais-5">Privacidade</h2>
   <ul>
     <li>O jogo não usa a internet, não tem conta nem cadastro e não pede nome completo, idade, e-mail, foto ou
     localização.</li>
@@ -182,7 +105,7 @@
   </ul>
   <p>Os detalhes estão na <a href="../privacidade/">política de privacidade</a>.</p>
 
-  <h2>O que dá para ajustar nas Opções</h2>
+  <h2 id="pais-6">O que dá para ajustar nas Opções</h2>
   <ul>
     <li>Pausa e pais: o tempo de jogo de hoje e da semana, o lembrete de pausa, o limite por dia, a classificação e um
     resumo para quem cuida.</li>
@@ -192,7 +115,7 @@
     tamanhos. Também dá para jogar com controle.</li>
   </ul>
 
-  <h2>Os riscos que avaliamos</h2>
+  <h2 id="pais-7">Os riscos que avaliamos</h2>
   <p>Resumo da avaliação feita para este jogo, pensando em quem joga com 6 anos ou mais.</p>
   <table>
     <tr><th>Risco</th><th>O que o Banzum faz</th></tr>
@@ -212,7 +135,7 @@
   </table>
   <p class="nota">Quando o jogo mudar, por exemplo com algo pela internet, esta avaliação e esta página mudam antes.</p>
 
-  <h2>Fale com a gente</h2>
+  <h2 id="pais-8">Fale com a gente</h2>
   <p>Dúvidas, sugestões ou problemas: <span class="contato">banzumjogo@gmail.com</span>. Se a criança quiser escrever,
   peça que escreva com você.</p>
   <p><strong>Para avisar de algo no jogo que desrespeite os direitos de crianças e adolescentes</strong>, escreva para o
@@ -221,8 +144,7 @@
   <p class="nota">O e-mail que você mandar serve só para responder e é apagado depois que a conversa termina. Ele não é
   passado a ninguém.</p>
 </main>
-<footer>
-  <p>Última atualização: 23 de dezembro de 2026. <a href="../privacidade/">Política de privacidade</a>.</p>
-</footer>
+</div>
+<footer class="rodape"><div><a href="../">Página inicial</a><a href="../privacidade/">Privacidade</a><span>banzumjogo@gmail.com</span></div></footer>
 </body>
 </html>
