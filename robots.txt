@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://banzum.github.io/sitemap.xml
