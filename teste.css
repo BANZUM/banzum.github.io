@@ -1,0 +1,42 @@
+.chamada{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;margin-top:4px}
+.chamada>a:not(.loja){color:#fff;line-height:50px;margin-top:14px;text-underline-offset:4px}
+.faixa{padding:clamp(40px,6vw,76px) max(5vw,20px)}
+.faixa>*{max-width:1040px;margin-inline:auto}
+.faixa h2{margin-top:0;margin-bottom:14px;font-size:clamp(32px,4.4vw,46px)}
+.faixa h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(26px,3vw,34px);line-height:1.12;margin:0 0 8px;text-wrap:balance}
+.faixa p{margin-top:0;margin-bottom:12px}
+.faixa a:not(.botao){color:inherit;text-underline-offset:3px}
+.conf h2{color:var(--rio)}
+.pontos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px;padding:0;list-style:none;margin-top:26px;margin-bottom:0}
+.pontos b{display:block;font-size:19px;line-height:1.35;margin-bottom:3px}
+.pontos li{border-top:3px solid var(--rio);padding-top:12px}
+.passos{background:#17434b;color:#fff;scroll-margin-top:0}
+.passos h2{color:#f2c14e}
+.aviso{background:#0e3138;border-radius:10px;padding:14px 20px}
+.passo{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,400px);gap:0 26px;padding:44px 0 0;scroll-margin-top:8px}
+.passo+.passo{margin-top:44px;border-top:1px solid #356068}
+.passo .n{width:60px;height:60px;border-radius:50%;background:#f2c14e;color:#17434b;font:700 34px/60px "Barlow Condensed","Arial Narrow",sans-serif;text-align:center}
+.passo figure{margin:0}
+.passo img{display:block;width:100%;height:auto}
+.passo figcaption{font-size:14px;color:#c3d8da;margin-top:10px;line-height:1.4}
+.passo.larga{grid-template-columns:64px minmax(0,1fr) minmax(0,520px)}
+form{color-scheme:light;background:#fff;color:#16292d;border-radius:12px;padding:24px;align-self:start}
+form label{display:block;font-weight:600;margin-bottom:16px}
+form input:not([type=checkbox]){display:block;width:100%;margin-top:5px;padding:11px 13px;font:inherit;font-weight:400;color:#16292d;background:#fff;border:2px solid #8aa3a7;border-radius:8px}
+form .caixa{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;font-weight:400;line-height:1.45}
+form input[type=checkbox]{width:24px;height:24px;margin:1px 0 0;accent-color:#0f5566}
+form :focus-visible,.botao:focus-visible{outline:3px solid #ef521d;outline-offset:2px}
+.botao{display:block;width:100%;padding:13px 18px;border:0;border-radius:8px;background:#f2c14e;color:#3a1d0f;font:inherit;font-weight:700;font-size:18px;line-height:1.35;cursor:pointer;text-align:center}
+.botao.claro{background:#e3eeef;color:#0f4552;font-size:16px}
+form small{display:block;font-size:15px;line-height:1.45;color:#4b6166;margin-top:12px}
+#pronto{border-top:1px solid #d5e0e1;margin-top:20px;padding-top:18px}
+#pronto pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:#eaf3f3;border-radius:8px;padding:12px 14px;margin:0 0 12px}
+.ajuda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}
+.ajuda h2{color:var(--rio)}
+.ajuda dt{font-weight:700;font-size:18px;line-height:1.35}
+.ajuda dd{margin:3px 0 18px}
+.ajuda dl{margin:0}
+.ajuda ul{padding-left:22px;margin:0 0 14px}.ajuda li{margin:7px 0}
+@media(max-width:860px){.passo,.passo.larga{grid-template-columns:48px minmax(0,1fr);gap:0 16px;padding-top:34px}.passo+.passo{margin-top:34px}.passo .n{width:46px;height:46px;line-height:46px;font-size:27px}.passo figure{grid-column:1/-1;margin-top:20px;justify-self:center;width:100%;max-width:400px}.passo.larga figure{max-width:560px}.passo form{grid-column:1/-1;margin-top:18px;max-width:520px}.ajuda{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.pontos{grid-template-columns:minmax(0,1fr);gap:20px}form{padding:20px 18px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
