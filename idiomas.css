@@ -1,0 +1,4 @@
+.p1 .conf p{max-width:42em}.p1 .conf p+p{margin-top:14px}
+.p1 .conf p b{display:inline;font-size:inherit}
+.p1 .conf .btn{width:min(100%,340px)}
+.p1 .conf .reg{margin-top:28px;font-size:15.5px;max-width:52em}
