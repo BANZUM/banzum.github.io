@@ -87,6 +87,7 @@ form output{font-weight:700}
 @media(max-width:819px){.p1 .pas form{margin-left:-82px}}
 #f[hidden],#pronto[hidden],#erro[hidden]{display:none}
 form .btn:disabled{opacity:.6}
+form select{width:100%;height:52px;padding:0 12px;font:inherit;font-weight:400;font-size:17px;color:inherit;background:#fff;border:2px solid #9ab0b3;border-radius:10px}
 #erro{margin:0;background:#fde4dd;border-radius:10px;padding:12px 14px;font-size:16px}
 #pronto{background:#fff;color:#1c2b2e;border-radius:18px;padding:22px;margin-top:14px;outline:0;overflow-wrap:anywhere}
 #pronto h4{font:400 30px/1.15 Anton,sans-serif;color:#0c5460;margin:0 0 8px}

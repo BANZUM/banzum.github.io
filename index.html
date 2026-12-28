@@ -47,9 +47,10 @@
 <form id="f" method="post">
 <label>Seu nome<input id="nome" name="name" autocomplete="name" required maxlength="80"></label>
 <label>O Gmail da sua Play Store<input id="gmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="seunome@gmail.com" required maxlength="120"></label>
+<label>Onde você viu o Banzum? (opcional)<select id="origem"><option value="">Escolha, se quiser</option><option>YouTube</option><option>Um conhecido me mandou</option><option>Outro lugar</option></select></label>
 <button class="btn" id="enviar" disabled>Enviar cadastro</button>
 <p id="erro" role="alert" hidden><b>O cadastro não foi enviado.</b> Veja se a internet está funcionando e toque em Enviar de novo. Se não der, escreva para <a href="mailto:banzumjogo@gmail.com">banzumjogo@gmail.com</a> com o seu nome e o seu Gmail.</p>
-<small>Seu nome e seu Gmail chegam ao Banzum pelo Formulários Google e servem só para o teste. Está na <a href="privacidade/">política de privacidade</a>.</small>
+<small>O que você preencher chega ao Banzum pelo Formulários Google e serve só para o teste. Está na <a href="privacidade/">política de privacidade</a>.</small>
 </form>
 <div id="pronto" tabindex="-1" hidden><h4>Cadastro enviado!</h4><p>Vamos responder para <b id="para"></b>. Se em 1 dia útil não chegar nada, nem na caixa de spam, escreva para <a href="mailto:banzumjogo@gmail.com">banzumjogo@gmail.com</a>.</p><button type="button" class="btn" id="outro">Corrigir ou cadastrar outra pessoa</button></div></div></li>
 <li><i>3</i><div><h3>Espere o convite</h3>
@@ -100,14 +101,15 @@
 <footer class="pe"><a href="pais/">Para pais e responsáveis</a><a href="privacidade/">Privacidade</a><span>banzumjogo@gmail.com</span></footer>
 </div>
 <script>{
-const $=i=>document.getElementById(i),f=$('f'),b=$('enviar'),F={id:'1FAIpQLSc-DjW2nBfRuV2qsrp5yUCt81dk1BzaMqgTF61zhakZIIBXkA',nome:'1872071356',gmail:'1456277154'};
+const $=i=>document.getElementById(i),f=$('f'),b=$('enviar'),F={id:'1FAIpQLSc-DjW2nBfRuV2qsrp5yUCt81dk1BzaMqgTF61zhakZIIBXkA',nome:'1872071356',gmail:'1456277154',origem:'1109330327'};
 b.disabled=false;
 f.addEventListener('submit',async e=>{e.preventDefault();if(b.disabled)return;
-const nome=$('nome').value.trim(),gmail=$('gmail').value.trim();
+const nome=$('nome').value.trim(),gmail=$('gmail').value.trim(),o=$('origem').value,q=new URLSearchParams({['entry.'+F.nome]:nome,['entry.'+F.gmail]:gmail});
+if(o)q.set('entry.'+F.origem,o);
 b.disabled=true;b.textContent='Enviando…';$('erro').hidden=true;
 try{if(!F.id)throw 0;
 // o Google não deixa a página ler a resposta (no-cors): aqui só dá para saber se o envio saiu do aparelho
-await fetch('https://docs.google.com/forms/d/e/'+F.id+'/formResponse',{method:'POST',mode:'no-cors',credentials:'omit',body:new URLSearchParams({['entry.'+F.nome]:nome,['entry.'+F.gmail]:gmail})});
+await fetch('https://docs.google.com/forms/d/e/'+F.id+'/formResponse',{method:'POST',mode:'no-cors',credentials:'omit',body:q});
 $('para').textContent=gmail;f.hidden=true;$('pronto').hidden=false;$('pronto').focus()}
 catch{$('erro').hidden=false}
 b.disabled=false;b.textContent='Enviar cadastro'});
