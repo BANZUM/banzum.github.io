@@ -35,27 +35,23 @@
 <main>
 <section class="fx ver"><div class="in"><div><h2>Assim é a corrida</h2><p>Você escolhe uma lenda, corre por sete rios de verdade e usa o poder dela para passar na frente.</p></div><div class="q"><video muted loop playsinline preload="none" width="1120" height="630" aria-label="Trechos do jogo: os barcos das lendas correm e soltam os poderes" poster="img/jogo.jpg" src="img/jogo.mp4"></video><button class="pausa" type="button" aria-label="Tocar o vídeo"></button></div></div></section>
 <section class="fx len"><div class="in"><h2>Oito lendas, oito poderes</h2><ul><li><div class="d" style="background:#ffcf3f"><img src="img/lenda-curupira.webp" width="760" height="656" loading="lazy" alt=""></div><h3>Curupira</h3><p>Pé virado: troca os comandos de quem estiver mais perto.</p></li><li><div class="d" style="background:#ff9fc4"><img src="img/lenda-iara.webp" width="760" height="688" loading="lazy" alt=""></div><h3>Iara</h3><p>Canto: encanta quem vem atrás.</p></li><li><div class="d" style="background:#7fd8ea"><img src="img/lenda-boto.webp" width="760" height="461" loading="lazy" alt=""></div><h3>Boto</h3><p>Mergulho: passa por baixo de todo mundo e volta lá na frente.</p></li><li><div class="d" style="background:#c3a6f0"><img src="img/lenda-matinta.webp" width="760" height="704" loading="lazy" alt=""></div><h3>Matinta Perera</h3><p>Assobio: dá um susto em quem estiver perto.</p></li><li><div class="d" style="background:#ff9b61"><img src="img/lenda-mapinguari.webp" width="760" height="655" loading="lazy" alt=""></div><h3>Mapinguari</h3><p>Urro: joga pro alto quem está em volta.</p></li><li><div class="d" style="background:#a9dd62"><img src="img/lenda-cobra.webp" width="760" height="546" loading="lazy" alt=""></div><h3>Mulher-Cobra</h3><p>Bote: faz rodar o barco mais perto.</p></li><li><div class="d" style="background:#ffb347"><img src="img/lenda-caipora.webp" width="760" height="699" loading="lazy" alt=""></div><h3>Caipora</h3><p>Manada: põe queixadas para atravessar o rio na frente do rival.</p></li><li><div class="d" style="background:#ff8a80"><img src="img/lenda-boi.webp" width="760" height="589" loading="lazy" alt=""></div><h3>Boi-bumbá</h3><p>Rodopio: dança invencível, e quem encosta sai rodando.</p></li></ul></div></section>
-<section class="fx pas" id="participar"><div class="in"><h2>Como entrar no teste</h2><p>Você precisa ter 18 anos ou mais, estar no Brasil e usar um celular Android 10 ou mais novo. iPhone não serve.</p>
+<section class="fx pas" id="participar"><div class="in"><h2>Como entrar no teste</h2><p>É preciso estar no Brasil e usar um celular Android 10 ou mais novo. iPhone não serve.</p>
 <p class="aviso"><b>O cadastro já está aberto.</b> O jogo já está no teste da Google Play e estamos preparando os convites, então a nossa resposta pode levar alguns dias.</p>
 <ol>
 <li><i>1</i><div><h3>Veja qual é o seu Gmail</h3>
 <p>Abra a <b>Play Store</b> no celular e toque na sua foto, no canto de cima. O e-mail que aparece é o que você vai usar no cadastro.</p>
 <details><summary>Ver a tela</summary><figure><img src="img/passo-gmail.webp" width="670" height="590" loading="lazy" alt="Desenho da Play Store: toque na foto, no canto de cima, e veja o e-mail que aparece embaixo do seu nome"><figcaption>Desenho da tela, para você se achar. No seu celular pode mudar um pouco.</figcaption></figure></details></div></li>
 <li id="cadastro"><i>2</i><div><h3>Faça o cadastro</h3>
-<p>Preencha e toque no botão. Seu aplicativo de e-mail abre com a mensagem pronta, e você só toca em <b>Enviar</b>.</p>
+<p>Preencha e toque em <b>Enviar cadastro</b>. É por aqui mesmo.</p>
 <noscript><p>Se o botão não funcionar, escreva para banzumjogo@gmail.com com o seu nome e o seu Gmail.</p></noscript>
-<form id="f">
+<form id="f" method="post">
 <label>Seu nome<input id="nome" name="name" autocomplete="name" required maxlength="80"></label>
 <label>O Gmail da sua Play Store<input id="gmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="seunome@gmail.com" required maxlength="120"></label>
-<label class="cx"><input id="ok" type="checkbox" required><span>Tenho 18 anos ou mais, estou no Brasil e meu celular é Android 10 ou mais novo.</span></label>
-<button class="btn">Abrir meu e-mail com o cadastro</button>
-<small>Esta página não guarda nem envia nada sozinha. Seus dados só saem daqui no e-mail que você mandar.</small>
-<div id="pronto" hidden role="status">
-<p><b>Falta tocar em Enviar no seu e-mail.</b> Se ele não abriu, copie a mensagem e mande para banzumjogo@gmail.com:</p>
-<pre id="msg"></pre>
-<button type="button" class="btn claro" id="copiar">Copiar a mensagem</button>
-</div>
-</form></div></li>
+<button class="btn" id="enviar" disabled>Enviar cadastro</button>
+<p id="erro" role="alert" hidden><b>O cadastro não foi enviado.</b> Veja se a internet está funcionando e toque em Enviar de novo. Se não der, escreva para <a href="mailto:banzumjogo@gmail.com">banzumjogo@gmail.com</a> com o seu nome e o seu Gmail.</p>
+<small>Seu nome e seu Gmail chegam ao Banzum pelo Formulários Google e servem só para o teste. Está na <a href="privacidade/">política de privacidade</a>.</small>
+</form>
+<div id="pronto" tabindex="-1" hidden><h4>Cadastro enviado!</h4><p>Vamos responder para <b id="para"></b>. Se em uma semana não chegar nada, nem na caixa de spam, escreva para <a href="mailto:banzumjogo@gmail.com">banzumjogo@gmail.com</a>.</p><button type="button" class="btn" id="outro">Corrigir ou cadastrar outra pessoa</button></div></div></li>
 <li><i>3</i><div><h3>Espere a nossa resposta</h3>
 <p>Ela vem de <b>banzumjogo@gmail.com</b> e traz dois links: o do <b>teste</b> e o do seu <b>código</b>. Uma pessoa põe você na lista, então não é na hora.</p>
 <p>Não chegou? Olhe também na caixa de spam.</p>
@@ -91,21 +87,25 @@
 <div><h2>Se algo der errado</h2>
 <dl><dt>Apareceu “App not available”</dt><dd>O app não está disponível para a conta que você abriu. Veja se é o mesmo Gmail do cadastro. Se for, espere uma hora e abra o link de novo.</dd>
 <dt>Apareceu um preço</dt><dd>Não compre. Escreva para a gente.</dd>
-<dt>O e-mail do cadastro não abriu</dt><dd>Copie a mensagem que aparece embaixo do botão e mande para banzumjogo@gmail.com.</dd>
+<dt>O cadastro não foi enviado</dt><dd>Veja se a internet está funcionando e tente de novo. Se não der, escreva para banzumjogo@gmail.com com o seu nome e o seu Gmail.</dd>
 <dt>Travou ou fechou</dt><dd>Tire um print e mande para a gente.</dd></dl></div>
 </div></section>
 </main>
 <footer class="pe"><a href="pais/">Para pais e responsáveis</a><a href="privacidade/">Privacidade</a><span>banzumjogo@gmail.com</span></footer>
 </div>
 <script>{
-const $=i=>document.getElementById(i),f=$('f');
-f.addEventListener('submit',e=>{e.preventDefault();
-const m='Oi! Quero testar o Banzum.\n\nNome: '+$('nome').value.trim()+'\nGmail da Play Store: '+$('gmail').value.trim()+'\n\nTenho 18 anos ou mais, estou no Brasil e meu celular é Android 10 ou mais novo.';
-$('msg').textContent=m;$('pronto').hidden=false;$('copiar').textContent='Copiar a mensagem';
-location.href='mailto:banzumjogo@gmail.com?subject='+encodeURIComponent('Quero testar o Banzum')+'&body='+encodeURIComponent(m.replace(/\n/g,'\r\n'))});
-$('copiar').addEventListener('click',async()=>{let ok=true;
-try{await navigator.clipboard.writeText($('msg').textContent)}catch{const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand('copy')}catch{ok=false}}
-$('copiar').textContent=ok?'Mensagem copiada':'Segure o dedo no texto para copiar'});
+const $=i=>document.getElementById(i),f=$('f'),b=$('enviar'),F={id:'1FAIpQLSc-DjW2nBfRuV2qsrp5yUCt81dk1BzaMqgTF61zhakZIIBXkA',nome:'1872071356',gmail:'1456277154'};
+b.disabled=false;
+f.addEventListener('submit',async e=>{e.preventDefault();if(b.disabled)return;
+const nome=$('nome').value.trim(),gmail=$('gmail').value.trim();
+b.disabled=true;b.textContent='Enviando…';$('erro').hidden=true;
+try{if(!F.id)throw 0;
+// o Google não deixa a página ler a resposta (no-cors): aqui só dá para saber se o envio saiu do aparelho
+await fetch('https://docs.google.com/forms/d/e/'+F.id+'/formResponse',{method:'POST',mode:'no-cors',credentials:'omit',body:new URLSearchParams({['entry.'+F.nome]:nome,['entry.'+F.gmail]:gmail})});
+$('para').textContent=gmail;f.hidden=true;$('pronto').hidden=false;$('pronto').focus()}
+catch{$('erro').hidden=false}
+b.disabled=false;b.textContent='Enviar cadastro'});
+$('outro').addEventListener('click',()=>{$('pronto').hidden=true;f.hidden=false;$('nome').focus()});
 }</script>
 <script>{
 // o vídeo só baixa e toca quando aparece na tela, e respeita quem pausou ou pediu menos movimento

@@ -85,9 +85,13 @@ form output{font-weight:700}
 .p1 figure img{width:100%;height:auto}
 .p1 figcaption{padding:10px 14px;font-size:14.5px;line-height:1.4}
 @media(max-width:819px){.p1 .pas form{margin-left:-82px}}
-form button.claro{background:#2b1608!important}
-#pronto{border-top:2px solid #d9e2e3;padding-top:14px}
-#pronto pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:16px;background:#fff3d6;border-radius:10px;padding:12px 14px;margin:12px 0}
+#f[hidden],#pronto[hidden],#erro[hidden]{display:none}
+form .btn:disabled{opacity:.6}
+#erro{margin:0;background:#fde4dd;border-radius:10px;padding:12px 14px;font-size:16px}
+#pronto{background:#fff;color:#1c2b2e;border-radius:18px;padding:22px;margin-top:14px;outline:0;overflow-wrap:anywhere}
+#pronto h4{font:400 30px/1.15 Anton,sans-serif;color:#0c5460;margin:0 0 8px}
+#pronto .btn{width:100%;margin-top:18px;background:#2b1608;font-size:16px;padding:0 8px}
+@media(max-width:819px){#pronto{margin-left:-82px}}
 .p1 .conf{background:#0c5460;color:#fff}
 .p1 .aju{background:#fff3d6}
 .aju .in{display:grid;gap:44px}
