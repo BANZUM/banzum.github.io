@@ -48,3 +48,7 @@
 .p1 .fam ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
 .p1 .cad .in{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .p1 .fixo{display:none}}
+
+/* convite a um conhecido, depois do cadastro */
+#pronto .ami{border-top:2px solid #f6d58c;margin-top:16px;padding-top:14px}#pronto .ami .btn{background:#d8391f;margin-top:12px}
+#pronto .btn.sec{background:none;color:#2b1608;border:2px solid #2b1608;margin-top:12px}
